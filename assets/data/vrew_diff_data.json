@@ -1,0 +1,4519 @@
+{
+  "task1_editor_diff": {
+    "summary": {
+      "total_original_words": 1642,
+      "total_edited_words": 1188,
+      "total_deleted": 454,
+      "deletion_by_type": {
+        "speech": 87,
+        "silence": 116,
+        "filler": 242,
+        "other": 18
+      }
+    },
+    "segments": [
+      {
+        "segment_id": "A",
+        "name": "Opening cleanup",
+        "time_range": "0s - 12s",
+        "context": "Opening - removed '자,' and initial silence/filler before actual content starts",
+        "stats": {
+          "total_words": 24,
+          "deleted": 7,
+          "kept": 17,
+          "deleted_speech": 2,
+          "deleted_filler": 3,
+          "deleted_silence": 2,
+          "deleted_speech_texts": [
+            "자,",
+            "자,"
+          ]
+        },
+        "words": [
+          {
+            "start": 0,
+            "dur": 0.38,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 0.38,
+            "dur": 0.28,
+            "text": "자,",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 0.66,
+            "dur": 0.49,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 1.15,
+            "dur": 0.51,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 1.66,
+            "dur": 0.5,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 2.16,
+            "dur": 0.26,
+            "text": "이제",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 2.42,
+            "dur": 1.11,
+            "text": "지금까지",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 3.53,
+            "dur": 0.88,
+            "text": "이야기했었던",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 4.41,
+            "dur": 0.72,
+            "text": "것들은",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 5.13,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 5.13,
+            "dur": 0.51,
+            "text": "진짜",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 5.64,
+            "dur": 0.34,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 5.98,
+            "dur": 0.84,
+            "text": "엑셀에서의",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 6.82,
+            "dur": 0.91,
+            "text": "생기초에",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 7.73,
+            "dur": 0.57,
+            "text": "관련해서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 8.3,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 8.3,
+            "dur": 0.84,
+            "text": "이야기를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 9.14,
+            "dur": 0.42,
+            "text": "드렸던",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 9.56,
+            "dur": 0.49,
+            "text": "거고요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 10.05,
+            "dur": 0.38,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 10.43,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 10.43,
+            "dur": 0.37,
+            "text": "자,",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 10.8,
+            "dur": 0.59,
+            "text": "이제",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 11.39,
+            "dur": 0.93,
+            "text": "지금서부터는",
+            "type": "speech",
+            "deleted": false
+          }
+        ]
+      },
+      {
+        "segment_id": "B",
+        "name": "Filler/transition cleanup in mid-lecture",
+        "time_range": "104s - 178s",
+        "context": "Mid-lecture about AI workflow setup. Heavy filler removal ('자'), unnecessary pauses, transition words. Includes removing repeated '자,' before new topics.",
+        "stats": {
+          "total_words": 164,
+          "deleted": 56,
+          "kept": 108,
+          "deleted_speech": 5,
+          "deleted_filler": 28,
+          "deleted_silence": 23,
+          "deleted_speech_texts": [
+            "자",
+            "AI와",
+            "자",
+            "자,",
+            "자,"
+          ]
+        },
+        "words": [
+          {
+            "start": 104.16,
+            "dur": 1.5,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 105.66,
+            "dur": 0.33,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 105.99,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 105.99,
+            "dur": 0.1,
+            "text": "자",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 106.09,
+            "dur": 0.91,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 107,
+            "dur": 0.49,
+            "text": "그래서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 107.49,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 108.49,
+            "dur": 0.03,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 108.52,
+            "dur": 0.82,
+            "text": "우리가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 109.34,
+            "dur": 0.33,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 109.67,
+            "dur": 0.35,
+            "text": "이제",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 110.02,
+            "dur": 0.67,
+            "text": "앞으로",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 110.69,
+            "dur": 0.29,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 110.98,
+            "dur": 0.03,
+            "text": "AI와",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 111.01,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 112.01,
+            "dur": 0.34,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 112.35,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 113.35,
+            "dur": 0.25,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 113.6,
+            "dur": 1.57,
+            "text": "관련해서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 115.17,
+            "dur": 0.58,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 115.75,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 115.75,
+            "dur": 0.89,
+            "text": "뭔가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 116.64,
+            "dur": 0.23,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 116.87,
+            "dur": 0.44,
+            "text": "작업",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 117.31,
+            "dur": 0.39,
+            "text": "효율성을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 117.7,
+            "dur": 0.36,
+            "text": "높이고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 118.06,
+            "dur": 0.31,
+            "text": "싶을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 118.37,
+            "dur": 0.34,
+            "text": "때는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 118.71,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 118.71,
+            "dur": 0.81,
+            "text": "한쪽에는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 119.52,
+            "dur": 0.33,
+            "text": "파일을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 119.85,
+            "dur": 0.48,
+            "text": "켜두고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 120.33,
+            "dur": 0.67,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 121,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 121,
+            "dur": 1.13,
+            "text": "한쪽에는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 122.13,
+            "dur": 0.97,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 123.1,
+            "dur": 0.42,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 123.52,
+            "dur": 0.32,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 123.84,
+            "dur": 0.59,
+            "text": "AI를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 124.43,
+            "dur": 0.46,
+            "text": "켜두라는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 124.89,
+            "dur": 0.35,
+            "text": "겁니다",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 125.24,
+            "dur": 0.39,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 125.63,
+            "dur": 0.65,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 126.28,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 126.28,
+            "dur": 0.31,
+            "text": "자",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 126.59,
+            "dur": 0.51,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 127.1,
+            "dur": 0.77,
+            "text": "어떻게?",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 127.87,
+            "dur": 0.16,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 128.03,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 128.03,
+            "dur": 0.26,
+            "text": "뭐",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 128.29,
+            "dur": 0.72,
+            "text": "요렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 129.01,
+            "dur": 0.23,
+            "text": "예를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 129.24,
+            "dur": 0.64,
+            "text": "들어서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 129.88,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 129.88,
+            "dur": 0.76,
+            "text": "엑셀",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 130.64,
+            "dur": 0.43,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 131.07,
+            "dur": 0.32,
+            "text": "파일이",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 131.39,
+            "dur": 0.34,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 131.73,
+            "dur": 0.59,
+            "text": "있어요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 132.32,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 132.32,
+            "dur": 0.31,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 132.63,
+            "dur": 0.43,
+            "text": "있으면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 133.06,
+            "dur": 0.48,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 133.54,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 133.73,
+            "dur": 0.16,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 133.89,
+            "dur": 0.45,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 134.34,
+            "dur": 0.23,
+            "text": "예를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 134.57,
+            "dur": 0.28,
+            "text": "들어서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 134.85,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 134.85,
+            "dur": 0.47,
+            "text": "여러분들",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 135.32,
+            "dur": 0.47,
+            "text": "모니터가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 135.79,
+            "dur": 0.38,
+            "text": "듀얼이",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 136.17,
+            "dur": 0.71,
+            "text": "아니에요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 136.88,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 136.88,
+            "dur": 0.31,
+            "text": "듀얼이",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 137.19,
+            "dur": 0.74,
+            "text": "아니면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 137.93,
+            "dur": 0.38,
+            "text": "어떻게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 138.31,
+            "dur": 0.49,
+            "text": "해주시면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 138.8,
+            "dur": 0.56,
+            "text": "되냐",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 139.36,
+            "dur": 0.38,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 139.74,
+            "dur": 0.58,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 140.32,
+            "dur": 0.65,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 140.97,
+            "dur": 0.76,
+            "text": "간단하죠",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 141.73,
+            "dur": 0.35,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 142.08,
+            "dur": 0.13,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 142.21,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 142.4,
+            "dur": 0.38,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 142.78,
+            "dur": 1.89,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 144.67,
+            "dur": 0.16,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 144.83,
+            "dur": 0.26,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 145.09,
+            "dur": 0.51,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 145.6,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 145.6,
+            "dur": 0.32,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 145.92,
+            "dur": 0.37,
+            "text": "해주시면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 146.29,
+            "dur": 0.72,
+            "text": "되잖아요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 147.01,
+            "dur": 0.35,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 147.36,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 147.36,
+            "dur": 0.36,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 147.72,
+            "dur": 0.41,
+            "text": "해서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 148.13,
+            "dur": 0.41,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 148.54,
+            "dur": 0.62,
+            "text": "이쪽에서는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 149.16,
+            "dur": 0.56,
+            "text": "작업하고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 149.72,
+            "dur": 0.55,
+            "text": "작업하다가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 150.27,
+            "dur": 0.43,
+            "text": "물으면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 150.7,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 150.7,
+            "dur": 0.23,
+            "text": "여기에",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 150.93,
+            "dur": 0.62,
+            "text": "물어보시고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 151.55,
+            "dur": 0.49,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 152.04,
+            "dur": 0.5,
+            "text": "그렇죠",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 152.54,
+            "dur": 0.2,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 152.74,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 152.74,
+            "dur": 0.71,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 153.45,
+            "dur": 0.44,
+            "text": "세팅을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 153.89,
+            "dur": 0.73,
+            "text": "하시면서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 154.62,
+            "dur": 0.51,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 155.13,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 155.13,
+            "dur": 0.68,
+            "text": "항상",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 155.81,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 156,
+            "dur": 0.32,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 156.32,
+            "dur": 0.33,
+            "text": "진행을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 156.65,
+            "dur": 0.43,
+            "text": "해주시면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 157.08,
+            "dur": 0.58,
+            "text": "된다",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 157.66,
+            "dur": 0.36,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 158.02,
+            "dur": 0.64,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 158.66,
+            "dur": 0.25,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 158.91,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 159.1,
+            "dur": 0.29,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 159.39,
+            "dur": 0.26,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 159.65,
+            "dur": 0.22,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 159.87,
+            "dur": 0.29,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 160.16,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 160.35,
+            "dur": 0.23,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 160.58,
+            "dur": 0.28,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 160.86,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 161.86,
+            "dur": 0.74,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 162.6,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 162.6,
+            "dur": 0.42,
+            "text": "자,",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 163.02,
+            "dur": 0.73,
+            "text": "그래서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 163.75,
+            "dur": 0.75,
+            "text": "(silence)",
+            "type": "unk",
+            "deleted": false
+          },
+          {
+            "start": 164.5,
+            "dur": 0.75,
+            "text": "1회차의",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 165.25,
+            "dur": 0.16,
+            "text": "차트",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 165.41,
+            "dur": 0.58,
+            "text": "시트를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 165.99,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 165.99,
+            "dur": 0.38,
+            "text": "나만의",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 166.37,
+            "dur": 0.74,
+            "text": "템플릿으로",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 167.11,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 167.11,
+            "dur": 0.53,
+            "text": "한번",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 167.64,
+            "dur": 0.46,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 168.1,
+            "dur": 0.21,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 168.31,
+            "dur": 1.24,
+            "text": "바꿔보는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 169.55,
+            "dur": 0.73,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 170.28,
+            "dur": 0.77,
+            "text": "재사용",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 171.05,
+            "dur": 0.82,
+            "text": "템플릿",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 171.87,
+            "dur": 1.41,
+            "text": "예시를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 173.28,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 173.47,
+            "dur": 0.71,
+            "text": "한번",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 174.18,
+            "dur": 0.4,
+            "text": "보도록",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 174.58,
+            "dur": 0.72,
+            "text": "해보겠습니다",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 175.3,
+            "dur": 0.38,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 175.68,
+            "dur": 0.76,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 176.44,
+            "dur": 0.42,
+            "text": "자,",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 176.86,
+            "dur": 0.41,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 177.27,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 177.27,
+            "dur": 0.77,
+            "text": "우리가",
+            "type": "speech",
+            "deleted": false
+          }
+        ]
+      },
+      {
+        "segment_id": "C",
+        "name": "NG cut - formula error retakes",
+        "time_range": "380s - 470s",
+        "context": "MAJOR NG CUT: Instructor makes spreadsheet formula errors, says '에러가 나네요?', '왜 에러가 나지?', '에러가 날 이유가 없는데?', struggles repeatedly, then gives up with '다음 영상에서 만나요!'. Entire retake sequence deleted.",
+        "stats": {
+          "total_words": 132,
+          "deleted": 113,
+          "kept": 19,
+          "deleted_speech": 26,
+          "deleted_filler": 67,
+          "deleted_silence": 11,
+          "deleted_speech_texts": [
+            "첫",
+            "번째",
+            "등호나",
+            "다음",
+            "영상에서",
+            "만나요!",
+            "에러가",
+            "나네요?",
+            "어?",
+            "왜",
+            "에러가",
+            "나지?",
+            "에러가",
+            "왜",
+            "나지?",
+            "에러가",
+            "날",
+            "이유가",
+            "없는데?",
+            "그쵸?",
+            "에러가",
+            "날",
+            "이유가",
+            "없지",
+            "않나요",
+            "다운피로"
+          ]
+        },
+        "words": [
+          {
+            "start": 380.25,
+            "dur": 0.26,
+            "text": "문제가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 380.51,
+            "dur": 0.37,
+            "text": "있을까요?",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 380.88,
+            "dur": 0.88,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 381.76,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 381.76,
+            "dur": 0.24,
+            "text": "(silence)",
+            "type": "unk",
+            "deleted": true
+          },
+          {
+            "start": 381.99,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 382.99,
+            "dur": 0.98,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 383.97,
+            "dur": 0.71,
+            "text": "첫",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 384.68,
+            "dur": 0.38,
+            "text": "번째",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 385.06,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 386.06,
+            "dur": 0.62,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 386.68,
+            "dur": 1.18,
+            "text": "문자가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 387.86,
+            "dur": 0.3,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 388.16,
+            "dur": 4.56,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 392.72,
+            "dur": 0.18,
+            "text": "등호나",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 392.9,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 393.9,
+            "dur": 0.99,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 394.89,
+            "dur": 0.47,
+            "text": "빼기일",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 395.36,
+            "dur": 0.26,
+            "text": "경우",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 395.62,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 395.62,
+            "dur": 0.72,
+            "text": "수식으로",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 396.34,
+            "dur": 0.64,
+            "text": "간주가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 396.98,
+            "dur": 0.62,
+            "text": "된데요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 397.6,
+            "dur": 0.96,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 398.56,
+            "dur": 1.15,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 399.71,
+            "dur": 0.23,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 399.94,
+            "dur": 1.76,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 401.7,
+            "dur": 0.22,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 401.92,
+            "dur": 0.68,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 402.6,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 402.6,
+            "dur": 0.12,
+            "text": "다음",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 402.72,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 403.72,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 404.72,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 405.72,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 406.72,
+            "dur": 0.48,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 407.2,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 408.2,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 409.2,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 410.2,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 411.2,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 412.2,
+            "dur": 0.33,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 412.53,
+            "dur": 1.78,
+            "text": "영상에서",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 414.31,
+            "dur": 0.65,
+            "text": "만나요!",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 414.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 415.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 416.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 417.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 418.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 419.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 420.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 421.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 422.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 423.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 424.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 425.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 426.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 427.96,
+            "dur": 0.46,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 428.42,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 428.42,
+            "dur": 0.29,
+            "text": "뭔가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 428.71,
+            "dur": 0.89,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 429.6,
+            "dur": 0.13,
+            "text": "자꾸",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 429.73,
+            "dur": 0.79,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 430.52,
+            "dur": 0.17,
+            "text": "에러가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 430.69,
+            "dur": 0.41,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 431.1,
+            "dur": 0.3,
+            "text": "나네요?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 431.4,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 432.4,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 433.4,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 434.4,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 435.4,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 436.4,
+            "dur": 0.55,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 436.95,
+            "dur": 0.29,
+            "text": "어?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 437.24,
+            "dur": 0.3,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 437.54,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 437.54,
+            "dur": 0.19,
+            "text": "왜",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 437.73,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 438.73,
+            "dur": 0.12,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 438.85,
+            "dur": 0.16,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 439.01,
+            "dur": 0.31,
+            "text": "에러가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 439.32,
+            "dur": 0.84,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 440.16,
+            "dur": 0.8,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 440.96,
+            "dur": 0.26,
+            "text": "나지?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 441.22,
+            "dur": 0.76,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 441.98,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 441.98,
+            "dur": 0.49,
+            "text": "에러가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 442.47,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 443.47,
+            "dur": 0.98,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 444.45,
+            "dur": 0.73,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 445.18,
+            "dur": 0.36,
+            "text": "왜",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 445.54,
+            "dur": 0.25,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 445.79,
+            "dur": 0.13,
+            "text": "나지?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 445.92,
+            "dur": 0.35,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 446.27,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 446.27,
+            "dur": 0.22,
+            "text": "에러가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 446.49,
+            "dur": 0.2,
+            "text": "날",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 446.69,
+            "dur": 0.16,
+            "text": "이유가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 446.85,
+            "dur": 0.49,
+            "text": "없는데?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 447.34,
+            "dur": 0.52,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 447.86,
+            "dur": 0.21,
+            "text": "그쵸?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 448.07,
+            "dur": 0.64,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 448.71,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 448.71,
+            "dur": 0.46,
+            "text": "(silence)",
+            "type": "unk",
+            "deleted": true
+          },
+          {
+            "start": 449.17,
+            "dur": 0.33,
+            "text": "에러가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 449.5,
+            "dur": 0.11,
+            "text": "날",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 449.61,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 450.61,
+            "dur": 0.34,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 450.95,
+            "dur": 0.15,
+            "text": "이유가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 451.1,
+            "dur": 0.71,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 451.81,
+            "dur": 0.54,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 452.35,
+            "dur": 0.85,
+            "text": "없지",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 453.2,
+            "dur": 0.56,
+            "text": "않나요",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 453.76,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 453.76,
+            "dur": 0.21,
+            "text": "(silence)",
+            "type": "unk",
+            "deleted": true
+          },
+          {
+            "start": 453.97,
+            "dur": 0.59,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 454.56,
+            "dur": 0.32,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 454.88,
+            "dur": 0.26,
+            "text": "다운피로",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 455.14,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 456.14,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 457.14,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 458.14,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 459.14,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 460.14,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 461.14,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 462.14,
+            "dur": 1.12,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 463.26,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 464.26,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 465.26,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 466.26,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 467.26,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 468.26,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 469.26,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          }
+        ]
+      },
+      {
+        "segment_id": "D",
+        "name": "Post-NG stumbling cleanup",
+        "time_range": "479s - 527s",
+        "context": "After NG cut recovery. Removed '그쵸?', false starts about '시작시간/끝나는시간', repeated stumbling explanations, and heavy filler words.",
+        "stats": {
+          "total_words": 107,
+          "deleted": 47,
+          "kept": 60,
+          "deleted_speech": 16,
+          "deleted_filler": 20,
+          "deleted_silence": 8,
+          "deleted_speech_texts": [
+            "그쵸?",
+            "제가",
+            "보니까",
+            "시작시간",
+            "끝나는",
+            "시간이",
+            "이렇게",
+            "되어버렸어요",
+            "시작시간은",
+            "눈에",
+            "자",
+            "약간",
+            "어",
+            "요",
+            "컨트롤",
+            "어"
+          ]
+        },
+        "words": [
+          {
+            "start": 479.21,
+            "dur": 0.39,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 479.6,
+            "dur": 0.17,
+            "text": "그쵸?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 479.77,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 479.77,
+            "dur": 0.19,
+            "text": "제가",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 479.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 480.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 481.96,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 482.96,
+            "dur": 0.04,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 483,
+            "dur": 0.39,
+            "text": "작업이",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 483.39,
+            "dur": 0.72,
+            "text": "서툴러서,",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 484.11,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 484.11,
+            "dur": 0.26,
+            "text": "오래",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 484.37,
+            "dur": 0.31,
+            "text": "걸리고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 484.68,
+            "dur": 0.71,
+            "text": "말았어요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 485.39,
+            "dur": 0.82,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 486.21,
+            "dur": 0.57,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 486.78,
+            "dur": 0.2,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 486.98,
+            "dur": 0.7,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 487.68,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 487.87,
+            "dur": 0.45,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 488.32,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 488.32,
+            "dur": 0.33,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 488.65,
+            "dur": 0.54,
+            "text": "해서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 489.19,
+            "dur": 0.35,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 489.54,
+            "dur": 0.41,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 489.95,
+            "dur": 0.59,
+            "text": "진행을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 490.54,
+            "dur": 0.62,
+            "text": "했네요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 491.16,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 491.16,
+            "dur": 0.52,
+            "text": "보니까",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 491.68,
+            "dur": 0.73,
+            "text": "시작시간",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 492.41,
+            "dur": 0.46,
+            "text": "끝나는",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 492.87,
+            "dur": 0.49,
+            "text": "시간이",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 493.36,
+            "dur": 0.66,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 494.02,
+            "dur": 0.22,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 494.24,
+            "dur": 0.47,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 494.71,
+            "dur": 0.27,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 494.98,
+            "dur": 0.62,
+            "text": "되어버렸어요",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 495.6,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 496.6,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 497.6,
+            "dur": 0.04,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 497.64,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 497.64,
+            "dur": 0.93,
+            "text": "시작시간은",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 498.57,
+            "dur": 0.82,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 499.39,
+            "dur": 0.19,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 499.58,
+            "dur": 0.23,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 499.81,
+            "dur": 0.55,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 500.36,
+            "dur": 0.48,
+            "text": "시작시간과",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 500.84,
+            "dur": 0.55,
+            "text": "완료시간이",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 501.39,
+            "dur": 0.44,
+            "text": "언젠지는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 501.83,
+            "dur": 0.5,
+            "text": "모르겠지만",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 502.33,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": true
+          },
+          {
+            "start": 502.33,
+            "dur": 0.81,
+            "text": "소요시간이",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 503.14,
+            "dur": 0.22,
+            "text": "몇",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 503.36,
+            "dur": 0.13,
+            "text": "분",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 503.49,
+            "dur": 0.31,
+            "text": "이상",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 503.8,
+            "dur": 0.31,
+            "text": "걸린",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 504.11,
+            "dur": 0.59,
+            "text": "것은",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 504.7,
+            "dur": 0.58,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 505.28,
+            "dur": 0.54,
+            "text": "눈에",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 505.82,
+            "dur": 0.2,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 506.02,
+            "dur": 0.3,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 506.32,
+            "dur": 0.38,
+            "text": "띄죠",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 506.7,
+            "dur": 0.7,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 507.4,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 507.4,
+            "dur": 0.15,
+            "text": "자",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 507.55,
+            "dur": 0.44,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 507.99,
+            "dur": 0.53,
+            "text": "근데",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 508.52,
+            "dur": 0.7,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 509.22,
+            "dur": 0.24,
+            "text": "그게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 509.46,
+            "dur": 0.54,
+            "text": "아니라",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 510,
+            "dur": 0.43,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 510.43,
+            "dur": 0.32,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 510.75,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 510.75,
+            "dur": 0.39,
+            "text": "(silence)",
+            "type": "unk",
+            "deleted": true
+          },
+          {
+            "start": 511.14,
+            "dur": 0.41,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 511.55,
+            "dur": 0.3,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 511.85,
+            "dur": 0.26,
+            "text": "약간",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 512.11,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 513.11,
+            "dur": 0.67,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 513.78,
+            "dur": 0.43,
+            "text": "어",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 514.21,
+            "dur": 0.16,
+            "text": "요",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 514.37,
+            "dur": 0.48,
+            "text": "오늘의",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 514.85,
+            "dur": 0.8,
+            "text": "미션을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 515.65,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 515.65,
+            "dur": 0.58,
+            "text": "그냥",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 516.23,
+            "dur": 0.57,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 516.8,
+            "dur": 0.41,
+            "text": "컨트롤",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 517.21,
+            "dur": 0.23,
+            "text": "C",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 517.44,
+            "dur": 0.86,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 518.3,
+            "dur": 1.12,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 519.42,
+            "dur": 0.48,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 519.9,
+            "dur": 0.16,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 520.06,
+            "dur": 0.52,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 520.58,
+            "dur": 0.56,
+            "text": "컨트롤",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 521.14,
+            "dur": 0.52,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 521.66,
+            "dur": 0.07,
+            "text": "V",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 521.73,
+            "dur": 0.59,
+            "text": "(silence)",
+            "type": "unk",
+            "deleted": false
+          },
+          {
+            "start": 522.32,
+            "dur": 0.27,
+            "text": "를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 522.59,
+            "dur": 0.65,
+            "text": "해가지고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 523.24,
+            "dur": 0.65,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 523.89,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 523.89,
+            "dur": 0.34,
+            "text": "여기다가",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 524.23,
+            "dur": 0.63,
+            "text": "붙여요",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 524.86,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 525.86,
+            "dur": 0.68,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 526.54,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 526.54,
+            "dur": 0.48,
+            "text": "어",
+            "type": "speech",
+            "deleted": true
+          }
+        ]
+      },
+      {
+        "segment_id": "E",
+        "name": "Reaction/confirmation word removal",
+        "time_range": "539s - 585s",
+        "context": "Between-topic transition. Removed '오 자 이렇게 바로' (excited reaction), '그쵸' (seeking confirmation), '네' (self-affirmation), '자' (transition filler).",
+        "stats": {
+          "total_words": 100,
+          "deleted": 29,
+          "kept": 71,
+          "deleted_speech": 9,
+          "deleted_filler": 10,
+          "deleted_silence": 10,
+          "deleted_speech_texts": [
+            "오",
+            "자",
+            "이렇게",
+            "바로",
+            "그쵸",
+            "예",
+            "네",
+            "그쵸?",
+            "자"
+          ]
+        },
+        "words": [
+          {
+            "start": 539.49,
+            "dur": 0.29,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 539.78,
+            "dur": 0.22,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 540,
+            "dur": 0.61,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 540.61,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 540.61,
+            "dur": 0.22,
+            "text": "오",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 540.83,
+            "dur": 0.25,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 541.08,
+            "dur": 0.08,
+            "text": "자",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 541.16,
+            "dur": 0.3,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 541.46,
+            "dur": 0.23,
+            "text": "바로",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 541.69,
+            "dur": 0.39,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 542.08,
+            "dur": 0.54,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 542.62,
+            "dur": 0.58,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 543.2,
+            "dur": 0.16,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 543.36,
+            "dur": 0.77,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 544.13,
+            "dur": 0.77,
+            "text": "나오죠",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 544.9,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 544.9,
+            "dur": 0.25,
+            "text": "그쵸",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 545.15,
+            "dur": 0.71,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 545.86,
+            "dur": 0.61,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 546.47,
+            "dur": 0.29,
+            "text": "예",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 546.76,
+            "dur": 0.29,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 547.05,
+            "dur": 0.24,
+            "text": "바로",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 547.29,
+            "dur": 0.6,
+            "text": "나오고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 547.89,
+            "dur": 0.88,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 548.77,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 548.77,
+            "dur": 0.95,
+            "text": "얘를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 549.72,
+            "dur": 0.42,
+            "text": "그대로",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 550.14,
+            "dur": 0.55,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 550.69,
+            "dur": 0.36,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 551.05,
+            "dur": 0.19,
+            "text": "해",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 551.24,
+            "dur": 0.44,
+            "text": "주시고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 551.68,
+            "dur": 0.3,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 551.98,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 551.98,
+            "dur": 0.36,
+            "text": "해당",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 552.34,
+            "dur": 0.66,
+            "text": "데이터를",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 553,
+            "dur": 0.41,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 553.41,
+            "dur": 0.24,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 553.65,
+            "dur": 0.65,
+            "text": "제대로",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 554.3,
+            "dur": 0.74,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 555.04,
+            "dur": 0.65,
+            "text": "지정을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 555.69,
+            "dur": 0.08,
+            "text": "해",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 555.77,
+            "dur": 0.4,
+            "text": "주시면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 556.17,
+            "dur": 0.6,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 556.77,
+            "dur": 0.33,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 557.1,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 557.1,
+            "dur": 2.93,
+            "text": "몇분",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 560.03,
+            "dur": 0.55,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 560.58,
+            "dur": 0.89,
+            "text": "걸렸던게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 561.47,
+            "dur": 0.45,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 561.92,
+            "dur": 0.16,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 562.08,
+            "dur": 0.17,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 562.25,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 562.25,
+            "dur": 0.34,
+            "text": "네",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 562.59,
+            "dur": 0.23,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 562.82,
+            "dur": 0.42,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 563.24,
+            "dur": 0.25,
+            "text": "이렇게",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 563.49,
+            "dur": 0.71,
+            "text": "몇초만에",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 564.2,
+            "dur": 0.46,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": false
+          },
+          {
+            "start": 564.66,
+            "dur": 0.43,
+            "text": "진행을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 565.09,
+            "dur": 0.13,
+            "text": "할",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 565.22,
+            "dur": 0.35,
+            "text": "수",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 565.57,
+            "dur": 0.43,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 566,
+            "dur": 0.46,
+            "text": "있다",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 566.46,
+            "dur": 0.23,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 566.69,
+            "dur": 0.22,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 566.91,
+            "dur": 0.93,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 567.84,
+            "dur": 0.31,
+            "text": "그쵸?",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 568.15,
+            "dur": 1,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 569.15,
+            "dur": 0.05,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 569.2,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 569.2,
+            "dur": 0.13,
+            "text": "자",
+            "type": "speech",
+            "deleted": true
+          },
+          {
+            "start": 569.33,
+            "dur": 0.85,
+            "text": "그리고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 570.18,
+            "dur": 0.99,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 571.17,
+            "dur": 0.23,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 571.4,
+            "dur": 0.66,
+            "text": "아까",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 572.06,
+            "dur": 0.59,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 572.65,
+            "dur": 0.5,
+            "text": "클로드",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 573.15,
+            "dur": 1.06,
+            "text": "프로젝트라고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 574.21,
+            "dur": 0.63,
+            "text": "하는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 574.84,
+            "dur": 0.36,
+            "text": "항목이",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 575.2,
+            "dur": 0.8,
+            "text": "있었는데",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 576,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 576,
+            "dur": 0.32,
+            "text": "클로드",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 576.32,
+            "dur": 0.8,
+            "text": "프로젝트라고",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 577.12,
+            "dur": 0.2,
+            "text": "하는",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 577.32,
+            "dur": 0.5,
+            "text": "것은",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 577.82,
+            "dur": 0.71,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 578.53,
+            "dur": 0.32,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 578.85,
+            "dur": 1.11,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 579.96,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 579.96,
+            "dur": 0.94,
+            "text": "여기에서",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 580.9,
+            "dur": 0.22,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": false
+          },
+          {
+            "start": 581.12,
+            "dur": 0.28,
+            "text": "새",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 581.4,
+            "dur": 0.71,
+            "text": "프로젝트",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 582.11,
+            "dur": 0.57,
+            "text": "버튼을",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 582.68,
+            "dur": 0.56,
+            "text": "누르시면",
+            "type": "speech",
+            "deleted": false
+          },
+          {
+            "start": 583.24,
+            "dur": 0.89,
+            "text": "(silence)",
+            "type": "filler",
+            "deleted": true
+          },
+          {
+            "start": 584.13,
+            "dur": 0.34,
+            "text": "(silence)",
+            "type": "silence",
+            "deleted": true
+          },
+          {
+            "start": 584.47,
+            "dur": 0,
+            "text": "(silence)",
+            "type": "noise",
+            "deleted": false
+          },
+          {
+            "start": 584.47,
+            "dur": 0.73,
+            "text": "반복되는",
+            "type": "speech",
+            "deleted": false
+          }
+        ]
+      }
+    ]
+  },
+  "task2_subtitle_diff": {
+    "summary": {
+      "total_caption_changes": 51,
+      "change_categories": {
+        "spelling_fixes": 0,
+        "terminology_changes": 0,
+        "caption_added": 42,
+        "text_edits": 6,
+        "other": 40
+      }
+    },
+    "diffs": [
+      {
+        "sub_clip": 7,
+        "edit_clip": 7,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "우선 여러분들 AI를 활용을 할 때는\n",
+        "spoken_words": "우선 여러분들 활용을 할 때는",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 15,
+        "edit_clip": 13,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그래서 여러분들 이 문제를 해결을 하려고\n",
+        "spoken_words": "자 그래서 여러분들 이 문제를 해결을 하려고",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 36,
+        "edit_clip": 32,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "제대로 할 필요가 있다 라는 것입니다\n",
+        "spoken_words": "제대로 할 필요가 있다는 것입니다",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 37,
+        "edit_clip": 33,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그래서 우리가 앞으로 AI와 관련해서\n",
+        "spoken_words": "그래서 우리가 이제 앞으로 관련해서",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 41,
+        "edit_clip": 37,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "어떻게? 뭐 이렇게\n",
+        "spoken_words": "어떻게? 뭐 요렇게",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 51,
+        "edit_clip": 45,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "여기에 물어보시고\n",
+        "spoken_words": "여기에 물어보시고 그렇죠",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 54,
+        "edit_clip": 48,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": null,
+        "sub_caption": "그래서 1회차의 차트 시트를\n",
+        "spoken_words": "그래서 1회차의 차트 시트를",
+        "change_types": [
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 74,
+        "edit_clip": 65,
+        "edit_captionMode": "MANUAL",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": "이렇게 프롬프트를 저장을 해놓으신다라고 한다면\n",
+        "sub_caption": "이렇게 프롬프트를\n",
+        "spoken_words": "이렇게 프롬포트를",
+        "change_types": [
+          "text_edit"
+        ]
+      },
+      {
+        "sub_clip": 77,
+        "edit_clip": 67,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그런데 여기에서 재활용을 할 때 있어서\n",
+        "spoken_words": "근데 여기에서 재활용을 할 때 있어서",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 84,
+        "edit_clip": 75,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "Claude Project라고 하는 애를\n",
+        "spoken_words": "클로드 프로젝트라고 하는 애를",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 86,
+        "edit_clip": 76,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "업무 별로 프로젝트를 만들어서\n",
+        "spoken_words": "업무별로 프로젝트를 만들어서",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 89,
+        "edit_clip": 79,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "Claude Project를 모르겠다\n",
+        "spoken_words": "클로드 프로젝트를 모르겠다",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 90,
+        "edit_clip": 80,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그래서 Claude Project 관련해 가지고",
+        "spoken_words": "그래서 클로드 프로젝트... 관련해 가지고",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 92,
+        "edit_clip": 83,
+        "edit_captionMode": "MANUAL",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": "자 어 우리가 한번 AI 없이도 해보고\n",
+        "sub_caption": "우리가 한번 AI 없이 해보고\n",
+        "spoken_words": "우리가 한번 AI 없이 해보고",
+        "change_types": [
+          "text_edit"
+        ]
+      },
+      {
+        "sub_clip": 93,
+        "edit_clip": 84,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "AI와 함께 작업을 진행을 해 보겠습니다\n",
+        "spoken_words": "AI 와 함께 작업을 진행을 해 보겠습니다",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 94,
+        "edit_clip": 85,
+        "edit_captionMode": "MANUAL",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": "자 어 2회차 실습파일 한번 다시 한번 켜 볼까요\n",
+        "sub_caption": "2회차 실습 파일 한번\n",
+        "spoken_words": "2회차 시스파일 한번",
+        "change_types": [
+          "text_edit"
+        ]
+      },
+      {
+        "sub_clip": 97,
+        "edit_clip": 87,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": null,
+        "sub_caption": "여기 AI 없이 AI 함께 뭐 이런게 있어요\n",
+        "spoken_words": "여기 AI 없이 AI 함께 뭐 이런게 있어요",
+        "change_types": [
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 98,
+        "edit_clip": 88,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "일단 AI 없이 우리 한번\n",
+        "spoken_words": "자 일단 AI 없이 우리 한번",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 100,
+        "edit_clip": 90,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": "vip 등급이 누적 매출이\n",
+        "sub_caption": "VIP 등급이 누적 매출이\n",
+        "spoken_words": "vip 등급이 누적 매출이",
+        "change_types": [
+          "mode_change_to_manual",
+          "capitalization:vip->VIP"
+        ]
+      },
+      {
+        "sub_clip": 105,
+        "edit_clip": 95,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "IFS를 쓸지 IF를 쓸지는 모르겠지만\n",
+        "spoken_words": "IF를 쓸지 IF를 쓸지는 모르겠지만",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 110,
+        "edit_clip": 100,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "500만원 이상인 경우 그렇죠?\n",
+        "spoken_words": "500만 원 이상인 경우 그렇죠?",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 111,
+        "edit_clip": 101,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "500만원 이상인 경우는 \n",
+        "spoken_words": "이상인 경우는 어떻게",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 114,
+        "edit_clip": 104,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "없으면 그냥\n",
+        "spoken_words": "",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 118,
+        "edit_clip": 107,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": "문자가 빼기일 경우\n",
+        "sub_caption": null,
+        "spoken_words": "문자가",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_removed"
+        ]
+      },
+      {
+        "sub_clip": 122,
+        "edit_clip": 110,
+        "edit_captionMode": "MANUAL",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": "따옴표로 해볼까? 그쵸?\n",
+        "sub_caption": "큰따옴표로 해볼까?\n",
+        "spoken_words": "",
+        "change_types": [
+          "text_edit"
+        ]
+      },
+      {
+        "sub_clip": 128,
+        "edit_clip": 114,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "시작 시간과 완료 시간이 언젠지는 모르겠지만\n",
+        "spoken_words": "시작시간과 완료시간이 언젠지는 모르겠지만",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 129,
+        "edit_clip": 115,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "소요 시간이 몇 분 이상 걸린 것은 눈에 띄죠\n",
+        "spoken_words": "소요시간이 몇 분 이상 걸린 것은 띄죠",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 130,
+        "edit_clip": 116,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그런데 그게 아니라\n",
+        "spoken_words": "근데 그게 아니라",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 131,
+        "edit_clip": 117,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "약간 오늘의 미션을\n",
+        "spoken_words": "오늘의 미션을",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 132,
+        "edit_clip": 118,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그냥 Ctrl+C, Ctrl+V 를 해가지고\n",
+        "spoken_words": "그냥 컨트롤 C V 를 해가지고",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 133,
+        "edit_clip": 119,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": null,
+        "sub_caption": "여기다가 붙여요\n",
+        "spoken_words": "여기다가 붙여요",
+        "change_types": [
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 134,
+        "edit_clip": 120,
+        "edit_captionMode": "MANUAL",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": "어 이것과 관련된 엑셀 수식이 필요해 써보겠습니다\n",
+        "sub_caption": "이것과 관련된\n",
+        "spoken_words": "이것과 관련된",
+        "change_types": [
+          "text_edit"
+        ]
+      },
+      {
+        "sub_clip": 137,
+        "edit_clip": 121,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "자 그럼 어떻게 되죠?\n",
+        "spoken_words": "자 그럼 어떻게",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 139,
+        "edit_clip": 124,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "이렇게 바로 나오죠\n",
+        "spoken_words": "나오죠",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 142,
+        "edit_clip": 127,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "해당 데이터를 제대로 지정을 해 주시면 ",
+        "spoken_words": "해당 데이터를 제대로 지정을 해 주시면 몇분",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 144,
+        "edit_clip": 129,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "이렇게 몇 초만에 진행을 할 수 있다\n",
+        "spoken_words": "이렇게 몇초만에 진행을 할 수 있다",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 145,
+        "edit_clip": 130,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그리고 아까 Claude Project라고\n",
+        "spoken_words": "그리고 아까 클로드 프로젝트라고",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 147,
+        "edit_clip": 131,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "Claude Project라고 하는 것은\n",
+        "spoken_words": "클로드 프로젝트라고 하는 것은",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 151,
+        "edit_clip": 135,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그래서 고객 데이터\n",
+        "spoken_words": "그래서 고객 데이터,",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 153,
+        "edit_clip": 137,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": null,
+        "sub_caption": "해가지고 프로젝트를 만들면\n",
+        "spoken_words": "해가지고 프로젝트를 만들면",
+        "change_types": [
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 154,
+        "edit_clip": 138,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "여기에서 비슷한 데이터들을\n",
+        "spoken_words": "여기에서 이제 비슷한 비슷한",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 159,
+        "edit_clip": 144,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그래서 그냥 채팅 창에서 하는 것보다는\n",
+        "spoken_words": "그래서 그냥 채팅창에서 하는 것보다는",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 160,
+        "edit_clip": 145,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": "업무별로 이렇게 프로젝트 단위로 나눠가지고\n",
+        "sub_caption": "업무 별로 이렇게 프로젝트 단위로\n",
+        "spoken_words": "업무별로 이렇게 프로젝트 단위로",
+        "change_types": [
+          "mode_change_to_manual"
+        ]
+      },
+      {
+        "sub_clip": 167,
+        "edit_clip": 153,
+        "edit_captionMode": "MANUAL",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": "어쨌든간 수십 분 걸렸던 것들이\n",
+        "sub_caption": "어쨌든간 수분 걸렸던 것들이\n",
+        "spoken_words": "어쨌든간 수분 걸렸던 것들이",
+        "change_types": [
+          "text_edit"
+        ]
+      },
+      {
+        "sub_clip": 170,
+        "edit_clip": 156,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "그런데 AI와 함께 하면은\n",
+        "spoken_words": "자 근데 AI와 함께 하면은",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 171,
+        "edit_clip": 157,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "TRANSCRIPT",
+        "edit_caption": null,
+        "sub_caption": "뭐 50초도 아니었죠\n",
+        "spoken_words": "뭐 50초도 아니었죠",
+        "change_types": [
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 182,
+        "edit_clip": 167,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "출근 직후에 Claude 탭 하나 열어두시고\n",
+        "spoken_words": "출근 직후에 클로드 탭 하나 열어두시고",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 183,
+        "edit_clip": 168,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "Claude Project 만드셔서\n",
+        "spoken_words": "클로드 프로젝트 만드셔서",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 185,
+        "edit_clip": 170,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "Claude Project 써가지고\n",
+        "spoken_words": "클로드 프로젝트 써가지고",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 189,
+        "edit_clip": 174,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "단축키 TOP 10을\n",
+        "spoken_words": "단축키 탑 10을",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      },
+      {
+        "sub_clip": 212,
+        "edit_clip": 194,
+        "edit_captionMode": "TRANSCRIPT",
+        "sub_captionMode": "MANUAL",
+        "edit_caption": null,
+        "sub_caption": "적용을 진행을 해주시면 되시겠습니다\n",
+        "spoken_words": "적용을 진행을 해주시면 됩니다 되시겠습니다",
+        "change_types": [
+          "mode_change_to_manual",
+          "caption_added"
+        ]
+      }
+    ]
+  }
+}
