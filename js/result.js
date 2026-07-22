@@ -34,18 +34,27 @@ export function retryAll() {
 export async function submitResult() {
   const name = document.getElementById('submit-name').value.trim();
   if (!name) { alert('이름을 입력해주세요.'); return; }
+
+  // 로딩 UI
+  const btn = document.getElementById('btn-submit-result');
+  btn.disabled = true;
+  btn.textContent = '제출 중...';
+
   const payload = {
     name,
-    role: state.currentRole === 'editor' ? '편집 담당자' : '자막 담당자',
+    role: state.currentRole,
     scores: state.exerciseResults.map(r => r ? r.score : 0),
-    timestamp: new Date().toISOString()
+    pm: '<@U07QCHNTDJB>'
   };
-  const SUBMIT_URL = '';
-  if (SUBMIT_URL) {
-    try { await fetch(SUBMIT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) }); } catch (e) { /* ignore */ }
-  } else {
-    console.log('Payload:', payload);
+  const SUBMIT_URL = 'https://script.google.com/macros/s/AKfycbwWd_YkGdja7pH0HgaPpjWtvL5iewNFIqeTo3xpdf6W801nnMfZQlvI0Rdzxz2emJF_Vg/exec';
+  try {
+    await fetch(SUBMIT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(payload) });
+    document.getElementById('submit-form-area').style.display = 'none';
+    document.getElementById('submit-success').style.display = 'block';
+  } catch (e) {
+    console.error('Submit error:', e);
+    btn.disabled = false;
+    btn.textContent = '제출하기';
+    alert('제출에 실패했습니다. 다시 시도해주세요.');
   }
-  document.getElementById('submit-form-area').style.display = 'none';
-  document.getElementById('submit-success').style.display = 'block';
 }

@@ -43,7 +43,11 @@ function renderGuideContent() {
   const nb = document.getElementById('guide-next');
   if (state.currentGuideStep === t - 1) {
     nb.textContent = '실전 연습 시작';
-    nb.onclick = () => { state.currentExIndex = 0; renderExercise(); showScreen('screen-exercise'); };
+    nb.onclick = () => {
+      state.currentExIndex = 0;
+      if (window.renderTutorial) window.renderTutorial();
+      showScreen('screen-tutorial');
+    };
   } else {
     nb.textContent = '다음';
     nb.onclick = () => guideNav(1);

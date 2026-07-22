@@ -376,53 +376,49 @@ export const exerciseData = {
   ],
   subtitle: [
     {
-      title:'용어 통일 + 추임새 제거 (실제 데이터)',
-      instruction:'영상을 보면서 아래 자막을 직접 수정하세요. 화면에 표시된 용어를 확인하세요.',
-      videoFile:'assets/video/팀스파르타_2026_편집과제.mp4',
-      videoStart:300, videoEnd:420,
-      hint:'화면 기준으로 용어 통일, 습관성 추임새("자", "어") 제거. 의미가 달라지는 수정은 금지!',
-      screenInfo:'화면 표시: Claude / Claude Project / VIP / Ctrl+C, Ctrl+V',
+      title:'한영 혼용 통일',
+      instruction:'영상을 보면서 자막을 수정하세요. 화면에 표시된 영문 브랜드명과 슬로건을 확인하고 표기를 통일하세요.',
+      videoFile:'assets/video/exercise-sub-1.mp4',
+      hint:'영문 브랜드명은 원래 영문 표기 그대로, 슬로건은 큰따옴표로 감싸고 영문 대소문자 규칙(Title Case)을 지켜 주세요.',
       clips:[
-        {num:84,original:'자 어 우리가 한번 AI 없이도 해보고',answer:'우리가 한번 AI 없이 해보고'},
-        {num:85,original:'자 어 2회차 실습파일 한번 다시 한번 켜 볼까요',answer:'2회차 실습 파일 한번'},
-        {num:100,original:'vip 등급이 누적 매출이',answer:'VIP 등급이 누적 매출이'},
-        {num:122,original:'따옴표로 해볼까? 그쵸?',answer:'큰따옴표로 해볼까?'},
-        {num:132,original:'그냥 컨트롤 C 컨트롤 V를 해가지고',answer:'그냥 Ctrl+C, Ctrl+V 를 해가지고'}
+        {num:1, original:'그 다음에 애플의 Think Different 혁신을 이끈 애플의 한마디였죠', answer:'그 다음에 Apple의 "Think Different"\n혁신을 이끈 Apple의 한마디였죠'},
+        {num:2, original:'그 다음에 우버의 경우', answer:'그 다음에 Uber의 경우'},
+        {num:3, original:'Move the way you want', answer:'"Move the Way You Want"'},
+        {num:4, original:'그 다음에 맥도날드는 I\'M loving IT 데플릭스', answer:'그 다음에 McDonald는 "I\'m Lovin\' It"'},
+        {num:5, original:'see what\'S next', answer:'Netflix "See What\'s Next"'}
       ],
-      feedback:'수정 포인트: (1) "자 어" 추임새 제거 (2) "실습파일"→"실습 파일" 띄어쓰기 (3) "vip"→"VIP" 대소문자 (4) "따옴표"→"큰따옴표" 정확한 표현, "그쵸?" 제거 (5) "컨트롤 C 컨트롤 V"→"Ctrl+C, Ctrl+V" 화면 기준 표기'
+      feedback:'수정 포인트: (1) 한글 브랜드명→영문 원표기(애플→Apple, 우버→Uber, 맥도날드→McDonald, 데플릭스→Netflix) (2) 슬로건은 큰따옴표로 감싸기 (3) Title Case 적용 (4) 클립1은 엔터로 두 줄 분할'
     },
     {
-      title:'화면 기준 용어 통일 — Claude Project',
-      instruction:'영상에서 화면에 표시된 용어를 확인하면서 자막을 수정하세요.',
-      videoFile:'assets/video/팀스파르타_2026_편집과제.mp4',
-      videoStart:470, videoEnd:560,
-      hint:'화면에 "Claude Project"로 표시되어 있으면 그대로 "Claude Project"로 적어야 합니다. "Claude"도 마찬가지.',
-      screenInfo:'화면 표시: Claude / Claude Project / TOP 10',
+      title:'인식 오류 + 자막 길이',
+      instruction:'영상을 보면서 자막을 수정하세요. 인식 오류를 교정하고, 자막 길이(22자 이내)를 지켜 주세요.',
+      videoFile:'assets/video/exercise-sub-2.mp4',
+      hint:'인식 오류(오타·탈자·반복)를 찾아 교정하세요. 격자 바가 빨간색이면 자막이 너무 깁니다. 자막이 없는 클립은 채점에서 제외됩니다.',
       clips:[
-        {num:84,original:'Claude Project라고 하는 애를',answer:'Claude Project라고 하는 애를'},
-        {num:89,original:'클로드 프로젝트를 모르겠다',answer:'Claude Project를 모르겠다'},
-        {num:90,original:'그래서 클로드 프로젝트 관련해 가지고',answer:'그래서 Claude Project 관련해 가지고'},
-        {num:145,original:'그리고 아까 클로드 프로젝트라고',answer:'그리고 아까 Claude Project라고'},
-        {num:182,original:'출근 직후에 클로드 탭 하나 열어두시고',answer:'출근 직후에 Claude 탭 하나 열어두시고'},
-        {num:189,original:'단축키 탑 10을',answer:'단축키 TOP 10을'}
+        {num:1, original:'20년 전 광고와 요즘 광고', answer:'20년 전 광고와 요즘 광고'},
+        {num:2, original:'이런 아마 보신 분도 있지 않을까 싶은데', answer:'이런 아마 보신 분도 있지 않을까 싶은데'},
+        {num:3, original:'이게 미모로 돌고 있긴 하거든요', answer:'이게 밈으로 돌고 있긴 하거든요'},
+        {num:4, original:'근데 제가 대학교 다닐 시절까지만 해도', answer:'그런데 제가 대학교 다닐 시절까지만 해도'},
+        {num:5, original:'무도라는 전국민적 공감대가 있었죠', answer:'무도라는 전국민적 공감대가 있었죠'},
+        {num:6, original:'그리고 조금 더 거슬러 올라가자면', answer:'그리고 조금 더 거슬러 올라가자면'},
+        {num:7, original:'어린 시절에는 어린 시절에는 뇌리에 박힌 광고들이 있었고', answer:'어린 시절에는 뇌리에 박힌 광고들이 있었고'}
       ],
-      feedback:'수정 포인트: (1) "클로드 프로젝트"→"Claude Project" (화면 기준, 4건) (2) "클로드"→"Claude" (3) "탑 10"→"TOP 10" (화면 기준). 클립 84는 이미 올바르게 표기되어 있으므로 수정 불필요. 모든 용어는 화면에 나온 그대로 표기해야 합니다.'
+      feedback:'수정 포인트: (1) 클립 3: "미모"→"밈" 인식 오류 교정 (2) 클립 4: "근데"→"그런데" (3) 클립 7: "어린 시절에는" 중복 제거 + 자막 길이 31자→23자로 단축'
     },
     {
-      title:'자막 추가/삭제 판단 + 내용 교정',
-      instruction:'영상을 보면서 자막을 확인하세요. 불필요한 자막은 빈칸으로, 오류가 있는 자막은 수정하세요.',
-      videoFile:'assets/video/팀스파르타_2026_편집과제.mp4',
-      videoStart:380, videoEnd:500,
-      hint:'화면 기준 용어 통일, 불필요한 반복/확인("그쵸?") 제거, 내용 오류 교정.',
-      screenInfo:'화면 표시: Claude Project / 엑셀 수식',
+      title:'자막 길이 + 표기',
+      instruction:'영상을 보면서 자막의 길이와 표기를 교정하세요. 격자 바가 빨간색(22자 초과)이면 자막을 줄여야 합니다.',
+      videoFile:'assets/video/exercise-sub-3.mp4',
+      hint:'불필요한 단어("이제" 등)를 제거하여 길이를 줄이세요. 숫자 표기는 한글로(3분의 1→삼분의일), 인용구는 큰따옴표로 감싸세요.',
       clips:[
-        {num:118,original:'문자가 빼기일 경우',answer:''},
-        {num:134,original:'어 이것과 관련된 엑셀 수식이 필요해 써보겠습니다',answer:'이것과 관련된'},
-        {num:147,original:'클로드 프로젝트라고 하는 것은',answer:'Claude Project라고 하는 것은'},
-        {num:160,original:'업무별로 이렇게 프로젝트 단위로 나눠가지고',answer:'업무 별로 이렇게 프로젝트 단위로'},
-        {num:167,original:'어쨌든간 수십 분 걸렸던 것들이',answer:'어쨌든간 수분 걸렸던 것들이'}
+        {num:1, original:'배달의 민족은 이제 배달 플랫폼이라는 새로운 시장을 개척하면서', answer:'배달의 민족은 배달 플랫폼이라는\n새로운 시장을 개척하면서'},
+        {num:2, original:'우리가 어떤 민족이니까라는 의문을 던지면서', answer:'"우리가 어떤 민족입니까?"\n라는 의문을 던지면서'},
+        {num:3, original:'이제 민족의 정체성까지는 아니지만 어쨌든 좀 강력한 훅을 던진 셈이죠', answer:'민족의 정체성까지는 아니지만\n어쨌든 좀 강력한 훅을 던진 셈이죠'},
+        {num:4, original:'그리고 3분의 1이라는 매트리스 브랜드가 있는데', answer:'그리고 삼분의일 이라는\n매트리스 브랜드가 있는데'},
+        {num:5, original:'하루 3분의 1 완벽한 수면의 시간이라는', answer:'"하루 삼분의일, 완벽한 수면의 시간"\n이라는 그 정체성을 나타낸 슬로건이 있고'},
+        {num:6, original:'그 정체성을 나타낸 슬로건이 있고', answer:''}
       ],
-      feedback:'수정 포인트: (1) 클립 118: 문맥상 불필요한 자막 → 삭제(빈칸) (2) 클립 134: "어" 추임새 제거 + 자막 길이 조정 (3) "클로드 프로젝트"→"Claude Project" (4) "업무별로"→"업무 별로" 띄어쓰기 + 뒷부분 조정 (5) "수십 분"→"수분" 실제 시연 시간에 맞는 교정'
+      feedback:'수정 포인트: (1) 클립 1: "이제" 제거 (2) 클립 2: "민족이니까"→"민족입니까?" + 큰따옴표 (3) 클립 3: "이제" 제거 (4) 클립 4·5: "3분의 1"→"삼분의일" (5) 클립 5: 큰따옴표+쉼표 추가'
     }
   ]
 };

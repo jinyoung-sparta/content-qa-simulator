@@ -10,9 +10,17 @@ export function renderExercise() {
   const ex = data[state.currentExIndex];
   document.getElementById('ex-title').textContent = `문제 ${state.currentExIndex + 1}`;
   document.getElementById('ex-counter').textContent = `${state.currentExIndex + 1} / ${data.length}`;
-  document.getElementById('ex-instruction').innerHTML = `
-    <div class="inst-title">영상을 들어보고 편집하세요. <span style="font-weight:400;color:var(--text-light);font-size:.85rem">클릭 = 삭제/복원 · 더블클릭 = 재생</span></div>
-  `;
+
+  if (state.currentRole === 'editor') {
+    document.getElementById('ex-instruction').innerHTML = `
+      <div class="inst-title">영상을 들어보고 편집하세요. <span style="font-weight:400;color:var(--text-light);font-size:.85rem">클릭 = 삭제/복원 · 더블클릭 = 재생</span></div>
+    `;
+    document.getElementById('ex-instruction').style.display = '';
+    document.getElementById('btn-tutorial-help').style.display = 'none';
+  } else {
+    document.getElementById('ex-instruction').style.display = 'none';
+    document.getElementById('btn-tutorial-help').style.display = '';
+  }
   document.getElementById('ex-submit-btn').textContent = '편집 완료';
 
   if (state.currentRole === 'editor') renderEditorExercise(ex);
@@ -52,17 +60,40 @@ export function submitExercise() {
     const score = Math.round((correctDels / totalCorrect) * 100);
     result = { score, correctDels, totalCorrect, wrongDels, missedDels, details, feedback: ex.feedback };
   } else {
-    let correct = 0;
-    const details = [];
-    state.exState.clips.forEach((clip, ci) => {
-      const expected = ex.clips[ci].answer;
-      const user = clip.userText.trim();
-      const isCorrect = user === expected;
-      if (isCorrect) correct++;
-      details.push({ num: clip.num, original: clip.original, expected, user, isCorrect });
+    // Expand answer clips (split \n) into flat list
+    const expandedAnswers = [];
+    ex.clips.forEach(exClip => {
+      if (exClip.skipGrading) {
+        expandedAnswers.push({ expected: '', skipped: true });
+      } else {
+        const lines = exClip.answer.split('\n');
+        lines.forEach(line => expandedAnswers.push({ expected: line }));
+      }
     });
-    const score = Math.round((correct / ex.clips.length) * 100);
-    result = { score, correct, total: ex.clips.length, details, feedback: ex.feedback };
+
+    // User clips are already individual
+    const userClips = state.exState.clips.map(c => c.userText.trim());
+
+    // Compare
+    const maxLen = Math.max(expandedAnswers.length, userClips.length);
+    let correct = 0;
+    let gradedCount = 0;
+    const details = [];
+    for (let i = 0; i < maxLen; i++) {
+      const ans = expandedAnswers[i] || { expected: '' };
+      const user = userClips[i] || '';
+      if (ans.skipped) {
+        details.push({ clipNum: i + 1, expected: ans.expected, user, isCorrect: null, skipped: true });
+        continue;
+      }
+      const isCorrect = user === ans.expected;
+      if (isCorrect) correct++;
+      gradedCount++;
+      details.push({ clipNum: i + 1, expected: ans.expected, user, isCorrect });
+    }
+    const total = gradedCount || 1;
+    const score = Math.round((correct / total) * 100);
+    result = { score, correct, total, details, feedback: ex.feedback };
   }
 
   state.exerciseResults[state.currentExIndex] = result;
@@ -89,31 +120,48 @@ function showExResult(result) {
     if (result.missedDels > 0) html += `<p style="color:#e65100;font-size:.88rem">&#9888; 삭제해야 하는데 남긴 워드: ${result.missedDels}개</p>`;
     if (result.wrongDels > 0) html += `<p style="color:#c62828;font-size:.88rem">&#9888; 유지해야 하는데 삭제한 워드: ${result.wrongDels}개</p>`;
   } else {
+    // Feedback first (top)
+    // Feedback at top
+    const fmtFeedback = result.feedback.replace(/\(\d+\)/g, m => `<br>${m}`).replace(/^<br>/, '');
+    html += `<div class="feedback-card" style="margin-bottom:20px"><strong>해설</strong><br>${fmtFeedback}</div>`;
+
+    // Clip-by-clip comparison
+    html += `<h3 style="font-size:.92rem;color:var(--text-sub);margin-bottom:10px">클립별 비교</h3>`;
     result.details.forEach(d => {
+      if (d.skipped) {
+        html += `<div class="result-clip result-clip-skipped">`;
+        html += `<div class="result-clip-header">클립 ${d.clipNum} <span style="font-size:.7rem;background:#e8e8e8;padding:1px 6px;border-radius:3px;margin-left:4px">채점 제외</span></div>`;
+        html += `<div class="result-user">${d.user || '(빈칸)'}</div>`;
+        html += `</div>`;
+        return;
+      }
+      const cls = d.isCorrect ? 'result-clip-correct' : 'result-clip-wrong';
       const icon = d.isCorrect ? '&#10004;' : '&#10008;';
       const color = d.isCorrect ? '#34c759' : '#ff3b30';
-      html += `<div style="background:#f9f9fb;border-radius:8px;padding:10px 14px;margin-bottom:8px">`;
-      html += `<div style="font-size:.82rem;color:#888">클립 ${d.num}</div>`;
+      html += `<div class="result-clip ${cls}">`;
+      html += `<div class="result-clip-header">클립 ${d.clipNum}</div>`;
       if (!d.isCorrect) {
-        html += `<div style="font-size:.88rem;margin-top:4px"><span style="color:${color}">${icon}</span> 내 답: <strong>${d.user || '(빈칸)'}</strong></div>`;
-        html += `<div style="font-size:.85rem;color:#34c759;margin-top:2px">&#10142; 정답: <strong>${d.expected || '(빈칸 — 무음 구간)'}</strong></div>`;
+        html += `<div class="result-user"><span style="color:${color}">${icon}</span> ${d.user || '(빈칸)'}</div>`;
+        html += `<div class="result-answer">&#10142; ${d.expected || '(빈칸)'}</div>`;
       } else {
-        html += `<div style="font-size:.88rem;margin-top:4px"><span style="color:${color}">${icon}</span> <strong>${d.user || '(빈칸)'}</strong></div>`;
+        html += `<div class="result-user"><span style="color:${color}">${icon}</span> ${d.user}</div>`;
       }
       html += `</div>`;
     });
   }
 
-  html += `<div class="feedback-card"><strong>&#128161; 해설</strong><br>${result.feedback}</div>`;
-  html += '</div>';
+  if (state.currentRole === 'editor') {
+    const fmtFeedback = result.feedback.replace(/\(\d+\)/g, m => `<br>${m}`).replace(/^<br>/, '');
+    html += `<div class="feedback-card"><strong>해설</strong><br>${fmtFeedback}</div>`;
+  }
 
   const isLast = state.currentExIndex >= exerciseData[state.currentRole].length - 1;
-  html += `<div style="display:flex;gap:10px;justify-content:flex-end;margin-top:16px">`;
+  html += `<div style="display:flex;gap:10px;justify-content:flex-end;margin-top:24px">`;
   html += `<button class="btn btn-secondary btn-sm" id="btn-retry-ex">다시 하기</button>`;
   html += isLast
     ? `<button class="btn btn-primary btn-sm" id="btn-final-result">최종 결과</button>`
     : `<button class="btn btn-primary btn-sm" id="btn-next-ex">다음 문제</button>`;
-  html += `</div>`;
+  html += `</div></div>`;
 
   document.getElementById('ex-result-content').innerHTML = html;
   showScreen('screen-exresult');

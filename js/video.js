@@ -64,6 +64,7 @@ function getExerciseEndTime(ex) {
   if (!ex.clips) return 0;
   let maxEnd = 0;
   ex.clips.forEach(c => {
+    if (!c.words) return;
     c.words.forEach(w => {
       if (w.s !== undefined) {
         const end = w.s + (w.d || 0);
